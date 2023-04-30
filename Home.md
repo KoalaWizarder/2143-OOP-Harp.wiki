@@ -13,7 +13,7 @@
 |  01  | [Abstraction](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Abstraction)       | Hiding of complex steps to allow ease-of-use |
 |  02  | [Attributes/Properties](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Attributes-(Properties))    | Basic building-blocks of each object in a program |
 |  03  | [Class](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Class)                    | Initial blueprint for an object within a program |
-|  04  | [Class Variable](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Class-Variable)           |  |
+|  04  | [Class Variable](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Class-Variable)           | Variable that can be accessed by each object of a specific class |
 |  05  | [Composition](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Composition)              |  |
 |  06  | [Constructor](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Constructor)              |  |
 |  07  | [Encapsulation](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Encapsulation)            |  |
