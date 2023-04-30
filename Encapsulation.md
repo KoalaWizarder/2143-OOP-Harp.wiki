@@ -1,1 +1,5 @@
-encapsulation info
+*Encapsulation* refers to the bundling of various data-members (attributes) and methods into a single, cohesive whole (usually as a user-defined class). As seen in the picture below, this can be thought of just like the bundling of medication into a single pill capsule.  
+
+<img src="https://user-images.githubusercontent.com/45467263/235379705-58a2b195-05a6-424c-8d8d-7d934f63b419.jpg" width="400" >
+
+What this does is allow for easier 'moving' of a set of data, as any attributes will be specific to the instance of the object that the data is within. It also allows for the hiding of specific attributes that one does not want easily accessed by everywhere in the program. For instance, if two objects are trying to share the same variable name, since the variables exist within separate objects, the compiler is able to parse which one the program is trying to use. 
