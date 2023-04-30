@@ -14,7 +14,7 @@
 |  02  | [Attributes/Properties](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Attributes-(Properties))    | Basic building-blocks of each object in a program |
 |  03  | [Class](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Class)                    | Initial blueprint for an object within a program |
 |  04  | [Class Variable](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Class-Variable)           | Variable that can be accessed by each object of a specific class |
-|  05  | [Composition](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Composition)              | 'Has-a' Relationship between Objects in a program |
+|  05  | [Composition](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Composition)              | 'Has-a' type of relationship between Objects in a program |
 |  06  | [Constructor](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Constructor)              | Function responsible for initializing of defined objects |
 |  07  | [Encapsulation](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Encapsulation)            |  |
 |  08  | [Friends](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Friends)                  |  |
