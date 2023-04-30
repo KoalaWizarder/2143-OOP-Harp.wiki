@@ -10,22 +10,22 @@
 
 |   #   | Term          | Definition                                      |
 | :---: | --------------- | -------------------------------------------------- |
-|  01  | [Abstraction]()              |  |
-|  02  | [Attributes/Properties]()    |  |
-|  03  | [Class]()                    |  |
-|  04  | [Class Variable]()           |  |
-|  05  | [Composition]()              |  |
-|  06  | [Constructor]()              |  |
-|  07  | [Encapsulation]()            |  |
-|  08  | [Friends]()                  |  |
-|  09  | [Inheritance]()              |  |
-|  10  | [Instance Variable]()        |  |
-|  11  | [Member Variable]()          |  |
-|  12  | [Method]()                   |  |
-|  13  | [Multiple Inheritance]()     |  |
-|  14  | [Object]()                   |  |
-|  15  | [Overloading]()              |  |
-|  16  | [Polymorphism]()             |  |
-|  17  | [Public/Private/Protected]() |  |
-|  18  | [Static]()                   |  |
-|  19  | [Virtual]()                  |  |
+|  01  | [Abstraction](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Abstraction)              |  |
+|  02  | [Attributes/Properties](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Attributes-(Properties))    |  |
+|  03  | [Class](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Class)                    |  |
+|  04  | [Class Variable](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Class-Variable)           |  |
+|  05  | [Composition](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Composition)              |  |
+|  06  | [Constructor](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Constructor)              |  |
+|  07  | [Encapsulation](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Encapsulation)            |  |
+|  08  | [Friends](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Friends)                  |  |
+|  09  | [Inheritance](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Inheritance)              |  |
+|  10  | [Instance Variable](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Instance-Variable)        |  |
+|  11  | [Member Variable](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Member-Variable)          |  |
+|  12  | [Method](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Method)                   |  |
+|  13  | [Multiple Inheritance](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Multiple-Inheritance)     |  |
+|  14  | [Object](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Object)                   |  |
+|  15  | [Overloading](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Overloading)              |  |
+|  16  | [Polymorphism](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Polymorphism)             |  |
+|  17  | [Public/Private/Protected](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Public-&-Private-&-Protected) |  |
+|  18  | [Static](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Static)                   |  |
+|  19  | [Virtual](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Virtual)                  |  |
