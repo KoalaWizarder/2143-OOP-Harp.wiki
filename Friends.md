@@ -40,7 +40,7 @@ class Bank{
 private:
    float treasure = 1000000;
 public:
-   friend returnType Robber::bribeSecurity(float amount, Bank &bank);
+   friend void Robber::bribeSecurity(float amount, Bank &bank);
 };
 
 class Robber{
