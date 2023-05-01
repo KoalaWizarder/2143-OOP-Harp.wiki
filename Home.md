@@ -21,7 +21,7 @@
 |  09  | [Inheritance](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Inheritance)              | 'Is-a' type of relationship between objects in a program |
 |  10  | [Instance Variable](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Instance-Variable)        | Refers to an object's personal copy of a variable |
 |  11  | [Member Variable](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Member-Variable)          | Any variable (instance or static) contained within an object |
-|  12  | [Method](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Method)                   |  |
+|  12  | [Method](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Method)                   | Any function defined as being part of a specific class |
 |  13  | [Multiple Inheritance](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Multiple-Inheritance)     |  |
 |  14  | [Object](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Object)                   |  |
 |  15  | [Overloading](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Overloading)              |  |
