@@ -26,6 +26,6 @@
 |  14  | [Object](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Object)                   | The actual state of a class as it exists in memory |
 |  15  | [Overloading](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Overloading)              | Implementation allowing functions with the same name to be referenced by different parameters |
 |  16  | [Polymorphism](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Polymorphism)             | Ability for program to choose different processes based on certain attributes |
-|  17  | [Public/Private/Protected](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Public-&-Private-&-Protected) |  |
+|  17  | [Public/Private/Protected](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Public-&-Private-&-Protected) | Access modifiers that restrict or allow various objects from accessing data under them |
 |  18  | [Static](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Static)                   |  |
 |  19  | [Virtual](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Virtual)                  |  |
