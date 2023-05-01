@@ -19,7 +19,7 @@
 |  07  | [Encapsulation](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Encapsulation)            | Concept of bundling various attributes/methods into a single unit |
 |  08  | [Friends](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Friends)                  | Concept behind `friend` keyword that allows access to private data members  |
 |  09  | [Inheritance](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Inheritance)              | 'Is-a' type of relationship between objects in a program |
-|  10  | [Instance Variable](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Instance-Variable)        |  |
+|  10  | [Instance Variable](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Instance-Variable)        | Refers to an object's personal copy of a variable |
 |  11  | [Member Variable](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Member-Variable)          |  |
 |  12  | [Method](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Method)                   |  |
 |  13  | [Multiple Inheritance](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Multiple-Inheritance)     |  |
