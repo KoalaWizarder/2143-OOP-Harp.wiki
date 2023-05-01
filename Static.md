@@ -11,4 +11,16 @@ int main(){
    int x = 5;
    cout << mathFunctions::fact(x) << '\n';
 ```
-(Note: since mathFunctions is NOT initialized, you must use the `className::methodName()` so the compiler knows what function to use)
+
+Note that since `mathFunctions` is NOT initialized, you must use the `className::methodName()` so the compiler knows what function to use. Normal syntax (if the method was not static) would first require the initializing of a `mathFunctions` object, and then the calling of `fact()` that pertains to that specific copy of `mathFunctions` as seen below:
+```
+class mathFunctions{
+public:
+   int fact(int n){return ((x == 1) ? 1 : n * fact(n-1) );}
+};
+
+int main(){
+   int x = 5;
+   mathFunctions helper;
+   cout << helper.fact(x) << '\n';
+```
