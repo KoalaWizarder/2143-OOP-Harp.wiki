@@ -1,7 +1,7 @@
 A *method* is function that is defined as being part of a single class, and is available to be used by any object of that class. In the following example, we can see that the `Hero` class contains the method `takeDamage()` which accepts an `int`, then alters the `Hero`'s health based on the number passed in.
 
 ```
-class Hero
+class Hero{
    int health = 100;
 public:
    void takeDamage(int damage){
