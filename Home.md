@@ -27,5 +27,5 @@
 |  15  | [Overloading](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Overloading)              | Implementation allowing functions with the same name to be referenced by different parameters |
 |  16  | [Polymorphism](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Polymorphism)             | Ability for program to choose different processes based on certain attributes |
 |  17  | [Public/Private/Protected](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Public-&-Private-&-Protected) | Access modifiers that restrict or allow various objects from accessing data under them |
-|  18  | [Static](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Static)                   |  |
-|  19  | [Virtual](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Virtual)                  |  |
+|  18  | [Static](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Static)                   | Keyword used in class-variable declaration that forces the program to initialize that data during compile-time |
+|  19  | [Virtual](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Virtual)                  | Keyword used in method declaration which implies that the method will be overrode by a subclass method |
