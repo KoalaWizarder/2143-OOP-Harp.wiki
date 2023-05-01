@@ -25,7 +25,7 @@
 |  13  | [Multiple Inheritance](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Multiple-Inheritance)     | Concept of a single object inheriting properties from more than one other object  |
 |  14  | [Object](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Object)                   | The actual state of a class as it exists in memory |
 |  15  | [Overloading](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Overloading)              | Implementation allowing functions with the same name to be referenced by different parameters |
-|  16  | [Polymorphism](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Polymorphism)             |  |
+|  16  | [Polymorphism](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Polymorphism)             | Ability for program to choose different processes based on certain attributes |
 |  17  | [Public/Private/Protected](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Public-&-Private-&-Protected) |  |
 |  18  | [Static](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Static)                   |  |
 |  19  | [Virtual](https://github.com/KoalaWizarder/2143-OOP-Harp/wiki/Virtual)                  |  |
