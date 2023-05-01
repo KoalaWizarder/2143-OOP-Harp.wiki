@@ -12,5 +12,6 @@ int main(){
    cout << arthur.health << '\n';    //50
    cout << merlin.health << '\n';    //100
 }
-
 ```
+
+As each `Hero` object contains its own instance copy of `health`, any change done to the health of `arthur` will NOT be done on `merlin`.
