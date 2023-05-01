@@ -1,1 +1,5 @@
-object info
+An *object* is the actual implementation of a class as it exists in memory during runtime. Objects are usually copies of specific classes in a program and allow for easy data manipulation and encapsulation. If classes serve as a plan or "blueprint" of an object, an object is the actual instance of that class. Objects, once created, have a state associated with them, and will keep that state until deleted (usually with a destructor). 
+
+Objects each have their own copy of the variables within a single class (exceptions exist through static variables), meaning that any changes done to a single object will not affect other objects of the same variety. In the picture below, one can see the relationship between a class and an actual object of that class.
+
+<img src="https://user-images.githubusercontent.com/45467263/235375621-0e566653-3f62-4749-9bfb-3c7b99d9e41c.png" width="550" height="400">
